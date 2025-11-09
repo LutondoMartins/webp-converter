@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Imagens para WebP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Conversor WebP</h1>
+      <p class="subtitle">Converta suas imagens JPG, PNG e outros formatos para WebP com qualidade profissional</p>
+    </header>
+
+    <div class="converter-card">
+      <div class="upload-zone" id="uploadZone">
+        <div class="upload-icon">📁</div>
+        <div class="upload-text">Clique ou arraste suas imagens aqui</div>
+        <div class="upload-hint">Suporta JPG, PNG, GIF, BMP e outros formatos - Múltiplas imagens permitidas</div>
+      </div>
+      <!-- Added multiple attribute to support multiple file selection -->
+      <input type="file" id="fileInput" accept="image/*" multiple>
+
+      <div class="controls hidden" id="controls">
+        <div class="control-group">
+          <label for="quality">
+            Qualidade: <span class="quality-value" id="qualityValue">90</span>%
+          </label>
+          <input type="range" id="quality" min="1" max="100" value="90">
+        </div>
+      </div>
+
+      <!-- New section to display multiple images in a grid -->
+      <div class="images-grid hidden" id="imagesGrid"></div>
+
+      <div class="stats hidden" id="stats">
+        <div class="stat-card">
+          <div class="stat-label">Total Original</div>
+          <div class="stat-value" id="statOriginalSize">-</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Total WebP</div>
+          <div class="stat-value" id="statWebpSize">-</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Economia Total</div>
+          <div class="stat-value" id="statSavings">-</div>
+        </div>
+      </div>
+
+      <div class="actions hidden" id="actions">
+        <!-- Added download all button for batch download -->
+        <button class="btn btn-primary" id="downloadAllBtn">
+          📦 Baixar Todas (ZIP)
+        </button>
+        <button class="btn btn-secondary" id="resetBtn">
+          🔄 Nova Conversão
+        </button>
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-title">Conversão Rápida</div>
+        <div class="feature-description">Processamento instantâneo direto no navegador</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎨</div>
+        <div class="feature-title">Controle de Qualidade</div>
+        <div class="feature-description">Ajuste a qualidade de 1% a 100%</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <div class="feature-title">100% Privado</div>
+        <div class="feature-description">Suas imagens nunca saem do seu dispositivo</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <div class="feature-title">Estatísticas</div>
+        <div class="feature-description">Veja quanto espaço você economizou</div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Conversor WebP - Todas as conversões são feitas localmente no seu navegador</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
